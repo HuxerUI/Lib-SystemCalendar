@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Lib-SystemCalendar Preview
+Exec=example_lib_system_calendar
+Icon=example_lib_system_calendar
+Categories=Utility;
+Terminal=false

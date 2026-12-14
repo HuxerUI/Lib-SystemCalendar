@@ -1,0 +1,1 @@
+-keep class org.huxerui.lib.systemcalendar.SystemCalendarModule$Factory { public <init>(); }

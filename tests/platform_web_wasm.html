@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Lib-SystemCalendar Web Test</title>
+</head>
+<body>
+  <pre id="output">Running Web SystemCalendar tests...</pre>
+  <script>
+    const output = document.getElementById("output");
+    var Module = {
+      print(text) { output.textContent += "\n" + text; },
+      printErr(text) { output.textContent += "\n[ERR] " + text; },
+      onExit(code) { window.__systemCalendarWebTestExitCode = code; }
+    };
+  </script>
+  <script src="systemcalendar_web_tests.js"></script>
+</body>
+</html>
