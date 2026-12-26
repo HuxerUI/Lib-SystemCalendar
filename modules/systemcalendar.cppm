@@ -5,7 +5,7 @@ module;
 #include <typeinfo>
 #include <huxerui/systemcalendar.h>
 
-export module SystemCalendar;
+export module huxerui.systemcalendar;
 
 export import huxerui;
 
