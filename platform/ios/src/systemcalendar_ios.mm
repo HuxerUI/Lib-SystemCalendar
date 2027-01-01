@@ -474,7 +474,7 @@ CalendarError MapNSError(NSError* error, const char* fallback_msg) {
       case EKErrorNoStartDate:
       case EKErrorNoEndDate:
       case EKErrorStartDateTooFarInFuture:
-      case EKErrorRecurrenceIntervalGreaterThanZero:
+      case EKErrorDurationGreaterThanRecurrence:
         return MakeError(CalendarErrorCode::InvalidArgument, detail.empty() ? fallback_msg : detail);
       default:
         break;
